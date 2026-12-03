@@ -1,0 +1,4 @@
+# Core long_memory, sync, and skills work with Python 3.10+ standard library only.
+# Optional dependencies for local vector semantic search (--semantic):
+numpy>=1.24.0
+fastembed>=0.3.0

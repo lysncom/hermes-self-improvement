@@ -1,0 +1,37 @@
+# Databases & backups (never commit user memory data)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.bak
+*.bak_*
+backups/
+.cluster-sync/
+
+# Node & environment configs
+nodes.json
+.env
+.env.*
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+
+# Runtime data & metrics
+skills/agent-review/data/
+*.json.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
